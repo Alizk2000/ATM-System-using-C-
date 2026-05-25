@@ -21,12 +21,4 @@ A simple ATM Management System built using C++ that simulates basic banking oper
 - Object-Oriented Programming (OOP)
 - File Handling (if used)
 
----
 
-## 📂 Project Structure
-ATM-System/
-│── main.cpp
-│── ATM.cpp
-│── ATM.h
-│── account.txt (if used)
-│── README.md
