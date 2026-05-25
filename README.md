@@ -24,7 +24,6 @@ A simple ATM Management System built using C++ that simulates basic banking oper
 ---
 
 ## 📂 Project Structure
-
 ATM-System/
 │── main.cpp
 │── ATM.cpp
